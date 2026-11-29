@@ -1,5 +1,5 @@
 {
-    "version":  96,
+    "version":  97,
     "base":  95,
     "chain":  [
                   {
@@ -7,6 +7,12 @@
                       "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v96/patch_96.pck",
                       "sha256":  "a4cf9b3e066485bc05956e544589b9d6c2b0d336966380e2fbfab106456ee65d",
                       "size":  255544
+                  },
+                  {
+                      "version":  97,
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v97/patch_97.pck",
+                      "sha256":  "e995197453326c9a79706aec771594908fabf6366d24b83989c6ead9fd44a315",
+                      "size":  312108
                   }
               ],
     "full_url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v95/OstatniaMinuta_v95_tylko_pck.zip",
