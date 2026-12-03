@@ -1,72 +1,84 @@
 {
-    "version":  106,
+    "version":  108,
     "base":  95,
     "chain":  [
                   {
                       "version":  96,
-                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v106/patch_106.pck",
-                      "sha256":  "5c63909cf46108b30a6ad1c6a57b5c117fbc5fd06c591568ae5a297d0cdcffb7",
-                      "size":  153130964
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
                   },
                   {
                       "version":  97,
-                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v106/patch_106.pck",
-                      "sha256":  "5c63909cf46108b30a6ad1c6a57b5c117fbc5fd06c591568ae5a297d0cdcffb7",
-                      "size":  153130964
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
                   },
                   {
                       "version":  98,
-                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v106/patch_106.pck",
-                      "sha256":  "5c63909cf46108b30a6ad1c6a57b5c117fbc5fd06c591568ae5a297d0cdcffb7",
-                      "size":  153130964
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
                   },
                   {
                       "version":  99,
-                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v106/patch_106.pck",
-                      "sha256":  "5c63909cf46108b30a6ad1c6a57b5c117fbc5fd06c591568ae5a297d0cdcffb7",
-                      "size":  153130964
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
                   },
                   {
                       "version":  100,
-                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v106/patch_106.pck",
-                      "sha256":  "5c63909cf46108b30a6ad1c6a57b5c117fbc5fd06c591568ae5a297d0cdcffb7",
-                      "size":  153130964
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
                   },
                   {
                       "version":  101,
-                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v106/patch_106.pck",
-                      "sha256":  "5c63909cf46108b30a6ad1c6a57b5c117fbc5fd06c591568ae5a297d0cdcffb7",
-                      "size":  153130964
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
                   },
                   {
                       "version":  102,
-                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v106/patch_106.pck",
-                      "sha256":  "5c63909cf46108b30a6ad1c6a57b5c117fbc5fd06c591568ae5a297d0cdcffb7",
-                      "size":  153130964
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
                   },
                   {
                       "version":  103,
-                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v106/patch_106.pck",
-                      "sha256":  "5c63909cf46108b30a6ad1c6a57b5c117fbc5fd06c591568ae5a297d0cdcffb7",
-                      "size":  153130964
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
                   },
                   {
                       "version":  104,
-                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v106/patch_106.pck",
-                      "sha256":  "5c63909cf46108b30a6ad1c6a57b5c117fbc5fd06c591568ae5a297d0cdcffb7",
-                      "size":  153130964
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
                   },
                   {
                       "version":  105,
-                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v106/patch_106.pck",
-                      "sha256":  "5c63909cf46108b30a6ad1c6a57b5c117fbc5fd06c591568ae5a297d0cdcffb7",
-                      "size":  153130964
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
                   },
                   {
                       "version":  106,
-                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v106/patch_106.pck",
-                      "sha256":  "5c63909cf46108b30a6ad1c6a57b5c117fbc5fd06c591568ae5a297d0cdcffb7",
-                      "size":  153130964
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
+                  },
+                  {
+                      "version":  107,
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
+                  },
+                  {
+                      "version":  108,
+                      "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v108/patch_108.pck",
+                      "sha256":  "953d3bd23bf630bcd6d6bba962476d4387d3585fbbd813127f8fbc06da12f3b6",
+                      "size":  154280636
                   }
               ],
     "full_url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v95/OstatniaMinuta_v95_tylko_pck.zip",
