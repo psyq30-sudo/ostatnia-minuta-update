@@ -1,5 +1,5 @@
 {
-    "version":  117,
+    "version":  118,
     "base":  95,
     "anchor":  110,
     "chain":  [
@@ -136,6 +136,12 @@
                        "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v117/patch_117.pck",
                        "sha256":  "de93257b7f80346e09c1275e106051f0ae2204a03bde563c26617c235444f639",
                        "size":  373440
+                   },
+                   {
+                       "version":  118,
+                       "url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v118/patch_118.pck",
+                       "sha256":  "9e9acead9bf6054692111a106406b1ab1c1c0103fc530561209dfc920c855f6e",
+                       "size":  336884
                    }
                ],
     "full_url":  "https://github.com/psyq30-sudo/ostatnia-minuta-update/releases/download/v95/OstatniaMinuta_v95_tylko_pck.zip",
